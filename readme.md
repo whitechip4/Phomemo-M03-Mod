@@ -1,6 +1,7 @@
 # Phomemo M03 Printer Module
 simple image printing python module for phomemo M03 Series (https://phomemo.com/collections/m03-series).
 *This module tested only in Windows 10 PC.
+*Python 3.11 or later is required (older Pillow releases have known vulnerabilities).
 
 ## Usage
 * connect to Phomemo M03 with USB Cable or connect via bluetooth
